@@ -1,0 +1,9 @@
+{
+    "char_cell_size": 10,
+    "l_w_0": 10,
+    "l_c_0": 10,
+    "beta_w_unaff": 0.0284,
+    "beta_c_unaff": 0.0398,
+    "beta_w_aff": 0.0284,
+    "beta_c_aff": 0.0398
+}
